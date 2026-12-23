@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+  <rect width="900" height="360" rx="14" fill="#0f172a"/>
+  <text x="40" y="44" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">DOM Footprint &amp; Memory Consumption</text>
+  <text x="40" y="66" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#94a3b8">Virtualization (FixedSizeList) eliminates 99.3% of mounted table rows and slashes peak JS heap by 82.4%</text>
+
+  <!-- Panel A: DOM Nodes -->
+  <rect x="40" y="92" width="390" height="232" rx="10" fill="#17233c" stroke="rgba(148,163,184,0.2)"/>
+  <text x="64" y="122" font-family="Inter, Segoe UI, sans-serif" font-size="14.5" font-weight="600" fill="#e2e8f0">Total DOM Nodes on Telemetry Route</text>
+  <text x="64" y="160" font-family="JetBrains Mono, monospace" font-size="12" fill="#fca5a5">Baseline: 54,353 nodes (3,000 rows)</text>
+  <rect x="64" y="170" width="330" height="30" rx="5" fill="#f87171"/>
+  <text x="64" y="232" font-family="JetBrains Mono, monospace" font-size="12" fill="#6ee7b7">Optimized: 721 nodes (20 rows) · -98.7%</text>
+  <rect x="64" y="242" width="6" height="30" rx="3" fill="#10b981"/>
+  <text x="64" y="302" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#94a3b8">75.4× smaller DOM tree for layout &amp; style recalculation</text>
+
+  <!-- Panel B: JS Heap -->
+  <rect x="460" y="92" width="400" height="232" rx="10" fill="#17233c" stroke="rgba(148,163,184,0.2)"/>
+  <text x="484" y="122" font-family="Inter, Segoe UI, sans-serif" font-size="14.5" font-weight="600" fill="#e2e8f0">JS Heap Memory (MB, Chrome performance.memory)</text>
+  <text x="484" y="156" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1">After Mount</text>
+  <rect x="484" y="164" width="141" height="18" rx="4" fill="#f87171"/>
+  <text x="633" y="177" font-family="JetBrains Mono, monospace" font-size="11" fill="#fca5a5">24.77 MB</text>
+  <rect x="484" y="186" width="50" height="18" rx="4" fill="#10b981"/>
+  <text x="542" y="199" font-family="JetBrains Mono, monospace" font-size="11" fill="#6ee7b7">8.74 MB (-64.7%)</text>
+
+  <text x="484" y="232" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1">Peak During Filter / Sort</text>
+  <rect x="484" y="240" width="330" height="18" rx="4" fill="#f87171"/>
+  <text x="808" y="253" font-family="JetBrains Mono, monospace" font-size="11" fill="#0f172a" text-anchor="end">58.01 MB</text>
+  <rect x="484" y="262" width="58" height="18" rx="4" fill="#10b981"/>
+  <text x="550" y="275" font-family="JetBrains Mono, monospace" font-size="11" fill="#6ee7b7">10.22 MB (-82.4%)</text>
+</svg>

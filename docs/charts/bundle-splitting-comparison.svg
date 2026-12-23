@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+  <rect width="900" height="360" rx="14" fill="#0f172a"/>
+  <text x="40" y="44" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#f1f5f9">Bundle Analysis: Monolithic Entry vs. Code Splitting (kB)</text>
+  <text x="40" y="66" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#94a3b8">React.lazy + Suspense splits 1 monolithic bundle (692.8 kB) into 14 fine-grained chunks</text>
+
+  <!-- Baseline -->
+  <text x="40" y="114" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#fca5a5">Baseline: 1 JS Chunk (index-Brbi9uts.js = 692.76 kB raw / 199.23 kB gzip)</text>
+  <rect x="40" y="126" width="800" height="44" rx="6" fill="#f87171"/>
+  <text x="440" y="153" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">index-Brbi9uts.js — 692.76 kB (ALL 6 routes + React + Redux + Recharts + Icons)</text>
+
+  <!-- Optimized -->
+  <text x="40" y="210" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="600" fill="#6ee7b7">Optimized: 14 JS Chunks (Entry index-*.js = 37.96 kB raw / 13.37 kB gzip · -94.5%)</text>
+  <!-- proportional bar totaling ~700.44 kB mapped to 808px -->
+  <rect x="40" y="222" width="44" height="44" rx="4" fill="#38bdf8"/>
+  <rect x="86" y="222" width="45" height="44" rx="4" fill="#818cf8"/>
+  <rect x="133" y="222" width="18" height="44" rx="4" fill="#fbbf24"/>
+  <rect x="153" y="222" width="632" height="44" rx="4" fill="#a78bfa"/>
+  <rect x="787" y="222" width="61" height="44" rx="4" fill="#10b981"/>
+
+  <text x="469" y="249" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">vendor-charts (recharts) — 553.2 kB (cached vendor chunk)</text>
+
+  <!-- Legend -->
+  <g font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#cbd5e1">
+    <rect x="40" y="286" width="12" height="12" rx="3" fill="#38bdf8"/><text x="58" y="296">index entry: 37.96 kB</text>
+    <rect x="200" y="286" width="12" height="12" rx="3" fill="#818cf8"/><text x="218" y="296">vendor-redux: 39.12 kB</text>
+    <rect x="372" y="286" width="12" height="12" rx="3" fill="#fbbf24"/><text x="390" y="296">vendor-icons: 15.22 kB</text>
+    <rect x="540" y="286" width="12" height="12" rx="3" fill="#a78bfa"/><text x="558" y="296">vendor-charts: 553.20 kB</text>
+    <rect x="716" y="286" width="12" height="12" rx="3" fill="#10b981"/><text x="734" y="296">10 lazy routes: 54.94 kB</text>
+  </g>
+  <text x="40" y="328" font-family="Inter, Segoe UI, sans-serif" font-size="12" fill="#94a3b8">On-demand lazy chunks: TelemetryContainer (19.33 kB), Experiments (10.47 kB), Forecasting (7.98 kB), Dashboard (5.82 kB), Settings (4.68 kB), Notifications (3.31 kB)</text>
+</svg>

@@ -1,0 +1,164 @@
+{
+  "generatedAt": "2026-12-21T13:52:36.460Z",
+  "initial": {
+    "label": "initial",
+    "totalWallMs": 8543,
+    "initialLoad": {
+      "initialJsRequests": 1,
+      "initialJsTransferBytes": 709387,
+      "initialJsDecodedBytes": 709387,
+      "initialJsFiles": [
+        "index-Brbi9uts.js"
+      ],
+      "domContentLoadedMs": 129,
+      "loadEventMs": 129.3
+    },
+    "afterMount": {
+      "domNodes": 54353,
+      "mountedRows": 3000,
+      "heapUsedMb": 24.77,
+      "totalHeapMb": 35.71
+    },
+    "interactions": {
+      "unrelatedToggle": {
+        "name": "unrelated_toggle",
+        "commitsAdded": 0,
+        "lastActualMs": 0,
+        "avgOfAddedMs": 0,
+        "sumOfAddedMs": 0,
+        "domNodes": 54353,
+        "mountedRows": 3000,
+        "heapUsedMb": 37.18,
+        "elapsedMs": 794.7
+      },
+      "sortChange": {
+        "name": "sort_anomaly",
+        "commitsAdded": 0,
+        "lastActualMs": 0,
+        "avgOfAddedMs": 0,
+        "sumOfAddedMs": 0,
+        "domNodes": 54353,
+        "mountedRows": 3000,
+        "heapUsedMb": 47.43,
+        "elapsedMs": 854.4
+      },
+      "filterSearch": {
+        "name": "filter_search",
+        "commitsAdded": 0,
+        "lastActualMs": 0,
+        "avgOfAddedMs": 0,
+        "sumOfAddedMs": 0,
+        "domNodes": 2513,
+        "mountedRows": 120,
+        "heapUsedMb": 58.01,
+        "elapsedMs": 805.1
+      },
+      "resetSearch": {
+        "name": "reset_search",
+        "commitsAdded": 0,
+        "lastActualMs": 0,
+        "avgOfAddedMs": 0,
+        "sumOfAddedMs": 0,
+        "domNodes": 54353,
+        "mountedRows": 3000,
+        "heapUsedMb": 24.52,
+        "elapsedMs": 894.4
+      },
+      "selectRow": {
+        "name": "select_row",
+        "commitsAdded": 0,
+        "lastActualMs": 0,
+        "avgOfAddedMs": 0,
+        "sumOfAddedMs": 0,
+        "domNodes": 54359,
+        "mountedRows": 3000,
+        "heapUsedMb": 44.17,
+        "elapsedMs": 829.7
+      }
+    }
+  },
+  "optimized": {
+    "label": "optimized",
+    "totalWallMs": 6926,
+    "initialLoad": {
+      "initialJsRequests": 8,
+      "initialJsTransferBytes": 669504,
+      "initialJsDecodedBytes": 669504,
+      "initialJsFiles": [
+        "index-DKNqcXMD.js",
+        "vendor-redux-BoaBdPzp.js",
+        "vendor-icons-D8Opec43.js",
+        "vendor-charts-U3ILmc0y.js",
+        "DashboardContainer-DIGfTWhq.js",
+        "AsyncStateView-Dg2c3eht.js",
+        "MetricCard-CUvw1tbX.js",
+        "useTemperatureUnit-Ckt5J6QZ.js"
+      ],
+      "domContentLoadedMs": 113.3,
+      "loadEventMs": 113.4
+    },
+    "afterMount": {
+      "domNodes": 721,
+      "mountedRows": 20,
+      "heapUsedMb": 8.74,
+      "totalHeapMb": 12.43
+    },
+    "interactions": {
+      "unrelatedToggle": {
+        "name": "unrelated_toggle",
+        "commitsAdded": 0,
+        "lastActualMs": 0,
+        "avgOfAddedMs": 0,
+        "sumOfAddedMs": 0,
+        "domNodes": 722,
+        "mountedRows": 20,
+        "heapUsedMb": 8.84,
+        "elapsedMs": 718.2
+      },
+      "sortChange": {
+        "name": "sort_anomaly",
+        "commitsAdded": 0,
+        "lastActualMs": 0,
+        "avgOfAddedMs": 0,
+        "sumOfAddedMs": 0,
+        "domNodes": 721,
+        "mountedRows": 20,
+        "heapUsedMb": 7.13,
+        "elapsedMs": 716.1
+      },
+      "filterSearch": {
+        "name": "filter_search",
+        "commitsAdded": 0,
+        "lastActualMs": 0,
+        "avgOfAddedMs": 0,
+        "sumOfAddedMs": 0,
+        "domNodes": 721,
+        "mountedRows": 20,
+        "heapUsedMb": 8.48,
+        "elapsedMs": 711.8
+      },
+      "resetSearch": {
+        "name": "reset_search",
+        "commitsAdded": 0,
+        "lastActualMs": 0,
+        "avgOfAddedMs": 0,
+        "sumOfAddedMs": 0,
+        "domNodes": 722,
+        "mountedRows": 20,
+        "heapUsedMb": 10.16,
+        "elapsedMs": 716.1
+      },
+      "selectRow": {
+        "name": "select_row",
+        "commitsAdded": 0,
+        "lastActualMs": 0,
+        "avgOfAddedMs": 0,
+        "sumOfAddedMs": 0,
+        "domNodes": 728,
+        "mountedRows": 20,
+        "heapUsedMb": 10.22,
+        "elapsedMs": 717.2
+      }
+    }
+  }
+}

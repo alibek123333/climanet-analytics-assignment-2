@@ -1,0 +1,171 @@
+{
+  "generatedAt": "2026-12-21T13:52:13.578Z",
+  "initial": {
+    "label": "initial",
+    "jsChunkCount": 1,
+    "initialJsChunkCount": 1,
+    "totalJsKb": 692.76,
+    "totalJsGzipKb": 199.23,
+    "initialJsKb": 692.76,
+    "initialJsGzipKb": 199.23,
+    "largestChunkKb": 692.76,
+    "largestChunkFile": "index-Brbi9uts.js",
+    "totalCssKb": 8.72,
+    "chunks": [
+      {
+        "file": "index-Brbi9uts.js",
+        "bytes": 709387,
+        "kb": 692.76,
+        "gzipBytes": 204016,
+        "gzipKb": 199.23,
+        "isInitial": true
+      }
+    ],
+    "css": [
+      {
+        "file": "index-JXlTgHB_.css",
+        "bytes": 8934,
+        "kb": 8.72,
+        "gzipBytes": 2507,
+        "gzipKb": 2.45,
+        "isInitial": true
+      }
+    ]
+  },
+  "optimized": {
+    "label": "optimized",
+    "jsChunkCount": 14,
+    "initialJsChunkCount": 4,
+    "totalJsKb": 700.44,
+    "totalJsGzipKb": 207.69,
+    "initialJsKb": 645.5,
+    "initialJsGzipKb": 187.14,
+    "largestChunkKb": 553.2,
+    "largestChunkFile": "vendor-charts-U3ILmc0y.js",
+    "totalCssKb": 8.72,
+    "chunks": [
+      {
+        "file": "vendor-charts-U3ILmc0y.js",
+        "bytes": 566472,
+        "kb": 553.2,
+        "gzipBytes": 159188,
+        "gzipKb": 155.46,
+        "isInitial": true
+      },
+      {
+        "file": "vendor-redux-BoaBdPzp.js",
+        "bytes": 40056,
+        "kb": 39.12,
+        "gzipBytes": 14983,
+        "gzipKb": 14.63,
+        "isInitial": true
+      },
+      {
+        "file": "index-DKNqcXMD.js",
+        "bytes": 38874,
+        "kb": 37.96,
+        "gzipBytes": 13695,
+        "gzipKb": 13.37,
+        "isInitial": true
+      },
+      {
+        "file": "TelemetryContainer-Blb6csh9.js",
+        "bytes": 19794,
+        "kb": 19.33,
+        "gzipBytes": 6925,
+        "gzipKb": 6.76,
+        "isInitial": false
+      },
+      {
+        "file": "vendor-icons-D8Opec43.js",
+        "bytes": 15585,
+        "kb": 15.22,
+        "gzipBytes": 3769,
+        "gzipKb": 3.68,
+        "isInitial": true
+      },
+      {
+        "file": "ExperimentsContainer-DYAeG8wn.js",
+        "bytes": 10725,
+        "kb": 10.47,
+        "gzipBytes": 3554,
+        "gzipKb": 3.47,
+        "isInitial": false
+      },
+      {
+        "file": "ForecastingContainer-DyTCLXJt.js",
+        "bytes": 8170,
+        "kb": 7.98,
+        "gzipBytes": 3109,
+        "gzipKb": 3.04,
+        "isInitial": false
+      },
+      {
+        "file": "DashboardContainer-DIGfTWhq.js",
+        "bytes": 5959,
+        "kb": 5.82,
+        "gzipBytes": 2385,
+        "gzipKb": 2.33,
+        "isInitial": false
+      },
+      {
+        "file": "SettingsContainer-BYgtr1D_.js",
+        "bytes": 4796,
+        "kb": 4.68,
+        "gzipBytes": 1658,
+        "gzipKb": 1.62,
+        "isInitial": false
+      },
+      {
+        "file": "NotificationsContainer-C_Hf_25H.js",
+        "bytes": 3385,
+        "kb": 3.31,
+        "gzipBytes": 1482,
+        "gzipKb": 1.45,
+        "isInitial": false
+      },
+      {
+        "file": "AsyncStateView-Dg2c3eht.js",
+        "bytes": 1269,
+        "kb": 1.24,
+        "gzipBytes": 618,
+        "gzipKb": 0.6,
+        "isInitial": false
+      },
+      {
+        "file": "MetricCard-CUvw1tbX.js",
+        "bytes": 995,
+        "kb": 0.97,
+        "gzipBytes": 527,
+        "gzipKb": 0.51,
+        "isInitial": false
+      },
+      {
+        "file": "formatters-B58iqUVk.js",
+        "bytes": 873,
+        "kb": 0.85,
+        "gzipBytes": 555,
+        "gzipKb": 0.54,
+        "isInitial": false
+      },
+      {
+        "file": "useTemperatureUnit-Ckt5J6QZ.js",
+        "bytes": 294,
+        "kb": 0.29,
+        "gzipBytes": 227,
+        "gzipKb": 0.22,
+        "isInitial": false
+      }
+    ],
+    "css": [
+      {
+        "file": "index-JXlTgHB_.css",
+        "bytes": 8934,
+        "kb": 8.72,
+        "gzipBytes": 2507,
+        "gzipKb": 2.45,
+        "isInitial": true
+      }
+    ]
+  }
+}
